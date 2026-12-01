@@ -1,7 +1,7 @@
 # Org execution rules
 
-<!-- BEGIN:org-rules src=32a4540 -->
-Synced from plan-and-design-repo `docs/agents/agent-execution-rules.digest.md` at 32a4540 by its org-rules-sync workflow. Don't edit this block: change the rules in plan-and-design-repo, and the next sync PR updates it here. Every R-NNN is explained at https://github.com/credinvest/plan-and-design-repo/blob/main/docs/agents/agent-execution-rules.md#r-nnn (lower-case id). Rules in this repo's AGENTS.md win where they are stricter.
+<!-- BEGIN:org-rules src=635ec17 -->
+Synced from plan-and-design-repo `docs/agents/agent-execution-rules.digest.md` at 635ec17 by its org-rules-sync workflow. Don't edit this block: change the rules in plan-and-design-repo, and the next sync PR updates it here. Every R-NNN is explained at https://github.com/credinvest/plan-and-design-repo/blob/main/docs/agents/agent-execution-rules.md#r-nnn (lower-case id). Rules in this repo's AGENTS.md win where they are stricter.
 
 - R-001 Concurrent-by-default execution
 - R-002 Default: parallelise independent work
@@ -174,4 +174,5 @@ Synced from plan-and-design-repo `docs/agents/agent-execution-rules.digest.md` a
 - R-183 Fix root causes; never silence failures
 - R-184 Don't pick a shallower fix because the deeper one costs more
 - R-185 Never stop at the dev sign-in page
+- R-186 Agents buy capacity only inside the owner's standing envelope
 <!-- END:org-rules -->
