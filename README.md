@@ -35,3 +35,10 @@ Releases are built and published from cred-platform-ts. Nothing is committed her
 3. electron-builder uploads the following files to a release here: `CRED-universal.dmg`, `CRED-universal.zip`, their `.blockmap` files, and `latest-mac.yml`. If it creates the release as a draft, publish it so it becomes the **latest** release. Installed apps and the download link above only see the latest published release.
 
 The download link above always points to `releases/latest/download/CRED-universal.dmg`, so you never need to edit this README for a new version.
+
+## Repository facts
+
+- **Owner:** the CRED Desktop maintainers in cred-platform-ts (`apps/desktop`).
+- **Run and test:** nothing to run or test here; the app is built and tested in cred-platform-ts.
+- **Branch model:** `main` only. Releases, not commits, carry the app.
+- **Agent docs:** `AGENTS.md` and `docs/agents/`.

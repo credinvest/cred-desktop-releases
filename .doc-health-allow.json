@@ -1,0 +1,6 @@
+[
+  {
+    "finding": "docs/agents/org-execution-rules.md: `docs/agents/agent-execution-rules.digest.md`",
+    "reason": "Synced org-rules block names the digest file in plan-and-design-repo, not a path in this repo; the sync rewrites any local edit."
+  }
+]
