@@ -6,10 +6,10 @@
 - Do not touch: never archive this repo, make it private, or rename or delete the latest release or its `latest-mac.yml`. Installed apps read it for updates.
 - Before you start any task in this repo, read `docs/agents/org-execution-rules.md` (org execution rules, synced from plan-and-design-repo).
 
-<!-- BEGIN:org-rules src=5184d2e -->
+<!-- BEGIN:org-rules src=660685c -->
 ## Org execution rules
 
-Synced from plan-and-design-repo [docs/agents/agent-execution-rules.digest.md](https://github.com/credinvest/plan-and-design-repo/blob/main/docs/agents/agent-execution-rules.digest.md) at 5184d2e by its org-rules-sync workflow. Don't edit this block: change the rules in plan-and-design-repo, and the next sync PR updates it here. Every R-NNN is explained at https://github.com/credinvest/plan-and-design-repo/blob/main/docs/agents/agent-execution-rules.md#r-nnn (lower-case id). This repo's own rules above win where they are stricter.
+Synced from plan-and-design-repo [docs/agents/agent-execution-rules.digest.md](https://github.com/credinvest/plan-and-design-repo/blob/main/docs/agents/agent-execution-rules.digest.md) at 660685c by its org-rules-sync workflow. Don't edit this block: change the rules in plan-and-design-repo, and the next sync PR updates it here. Every R-NNN is explained at https://github.com/credinvest/plan-and-design-repo/blob/main/docs/agents/agent-execution-rules.md#r-nnn (lower-case id). This repo's own rules above win where they are stricter.
 
 - R-001 Concurrent-by-default execution (+002,006)
 - R-078 Assigned tickets go to fan-out
@@ -141,4 +141,5 @@ Synced from plan-and-design-repo [docs/agents/agent-execution-rules.digest.md](h
 - R-191 Build on CRED's platform services
 - R-192 No third-party automation platforms
 - R-193 Search before you build, and finish
+- R-194 Owner-ask daily batch
 <!-- END:org-rules -->
