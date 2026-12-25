@@ -41,4 +41,4 @@ The download link above always points to `releases/latest/download/CRED-universa
 - **Owner:** the CRED Desktop maintainers in cred-platform-ts (`apps/desktop`).
 - **Run and test:** nothing to run or test here; the app is built and tested in cred-platform-ts.
 - **Branch model:** `main` only. Releases, not commits, carry the app.
-- **Agent docs:** `AGENTS.md` and `docs/agents/`.
+- **Agent docs:** `AGENTS.md`.
